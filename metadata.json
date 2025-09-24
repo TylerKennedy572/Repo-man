@@ -1,0 +1,7 @@
+{
+  "name": "VIN Finder PWA",
+  "description": "A community-driven Progressive Web App for reporting and finding lost or misplaced vehicles using VIN recognition.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
